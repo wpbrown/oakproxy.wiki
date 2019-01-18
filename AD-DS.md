@@ -1,0 +1,16 @@
+# SSO Resources
+WinINet will not automatically send Negotiate credentials to machines that are not marked in the 'Local Intranet' zone. A key learning for me was to also set the 'Wow6432Node' because some worker processes are 32-bit.
+
+* [Intranet site is identified as an Internet site when you use an FQDN or an IP address](https://support.microsoft.com/en-us/help/303650/intranet-site-is-identified-as-an-internet-site-when-you-use-an-fqdn-o)
+* [Internet Explorer security zones registry entries for advanced users](https://support.microsoft.com/en-us/help/182569/internet-explorer-security-zones-registry-entries-for-advanced-users)
+* Related: [SSO to AAD by sending Kerberos credential to the cloud](https://docs.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-sso-quick-start#step-3-roll-out-the-feature)
+
+# Group Policy
+* [Manage Local Group Policy Objects from PowerShell and Desired State Configuration](https://davewyatt.wordpress.com/2015/03/31/manage-local-group-policy-objects-from-powershell-and-desired-state-configuration/)
+
+# Impersonation Resources
+* [Resource Based Delegation in Server 2012](https://blogs.uw.edu/kool/2016/10/26/kerberos-delegation-in-active-directory/)
+* [Impersonation Level Information](https://docs.microsoft.com/en-us/dotnet/framework/wcf/feature-details/delegation-and-impersonation-with-wcf)
+* [Privileges in Windows](https://docs.microsoft.com/en-us/windows/desktop/secauthz/privileges)
+* [Library for Managing Privileges in .NET](https://archive.codeplex.com/?p=processprivileges)
+* [Configure Delegation in PowerShell](https://4sysops.com/archives/how-to-configure-computer-delegation-with-powershell/)
