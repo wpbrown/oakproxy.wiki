@@ -14,3 +14,4 @@ WinINet will not automatically send Negotiate credentials to machines that are n
 * [Privileges in Windows](https://docs.microsoft.com/en-us/windows/desktop/secauthz/privileges)
 * [Library for Managing Privileges in .NET](https://archive.codeplex.com/?p=processprivileges)
 * [Configure Delegation in PowerShell](https://4sysops.com/archives/how-to-configure-computer-delegation-with-powershell/)
+* [Kerberos in IIS](https://blogs.msdn.microsoft.com/chiranth/2014/04/17/setting-up-kerberos-authentication-for-a-website-in-iis/) 
