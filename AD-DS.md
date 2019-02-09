@@ -17,3 +17,4 @@ WinINet will not automatically send Negotiate credentials to machines that are n
 * [Kerberos in IIS](https://blogs.msdn.microsoft.com/chiranth/2014/04/17/setting-up-kerberos-authentication-for-a-website-in-iis/) 
 * [ASP.NET Impersonation](https://support.microsoft.com/en-us/help/306158/how-to-implement-impersonation-in-an-asp-net-application)
 * [ASP.NET Impersonation and IIS](https://blogs.msdn.microsoft.com/autz_auth_stuff/2011/05/06/impersonation/)
+* [IIS Errors](https://blogs.iis.net/rickbarber/working-past-500-internal-server-error)
