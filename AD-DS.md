@@ -18,3 +18,6 @@ WinINet will not automatically send Negotiate credentials to machines that are n
 * [ASP.NET Impersonation](https://support.microsoft.com/en-us/help/306158/how-to-implement-impersonation-in-an-asp-net-application)
 * [ASP.NET Impersonation and IIS](https://blogs.msdn.microsoft.com/autz_auth_stuff/2011/05/06/impersonation/)
 * [IIS Errors](https://blogs.iis.net/rickbarber/working-past-500-internal-server-error)
+* [Kerberos Extension Spec](https://msdn.microsoft.com/en-us/library/cc246080.aspx)
+* [How Windows Server 2012 Eases the Pain of Kerberos Constrained Delegation, Part 1](https://www.itprotoday.com/windows-server/how-windows-server-2012-eases-pain-kerberos-constrained-delegation-part-1)
+* [How Windows Server 2012 Eases the Pain of Kerberos Constrained Delegation, Part 2](https://www.itprotoday.com/windows-server/how-windows-server-2012-eases-pain-kerberos-constrained-delegation-part-2)
