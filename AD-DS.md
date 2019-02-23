@@ -22,3 +22,4 @@ WinINet will not automatically send Negotiate credentials to machines that are n
 * [How Windows Server 2012 Eases the Pain of Kerberos Constrained Delegation, Part 1](https://www.itprotoday.com/windows-server/how-windows-server-2012-eases-pain-kerberos-constrained-delegation-part-1)
 * [How Windows Server 2012 Eases the Pain of Kerberos Constrained Delegation, Part 2](https://www.itprotoday.com/windows-server/how-windows-server-2012-eases-pain-kerberos-constrained-delegation-part-2)
 * [Kerberizing Applications Using Security Support Provider Interface](http://www.informit.com/articles/article.aspx?p=20989)
+* [S4U2Self with GSSAPI](https://web.mit.edu/kerberos/krb5-latest/doc/appdev/gssapi.html)
