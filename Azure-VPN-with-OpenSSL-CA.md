@@ -1,3 +1,5 @@
+**This needs to move to [azentlab](https://github.com/wpbrown/azentlab).**
+
 There are instructions for setting up certificates with [PowerShell](https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-certificates-point-to-site) and [StrongSwan](https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-certificates-point-to-site-linux) in the docs. If you just want to use OpenSSL on Linux to run your CA for Azure VPN, here's how.
 
 # Setup Your CA
